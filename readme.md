@@ -43,6 +43,7 @@
 - [我心爱之人的妹妹](https://pan.quark.cn/s/964c77897e56)
 - [物语系列](https://pan.quark.cn/s/17f390cd7ca0)
 - [魔法使之夜](https://pan.quark.cn/s/f639d7bbd365)
+- [黑色子弹(漆黑的子弹)](https://pan.quark.cn/s/f44dc39a8130)
 - [香格里拉开拓异境～粪作猎手挑战神作～](https://pan.quark.cn/s/348818675aa5)
 - [想要成为影之实力者](https://pan.quark.cn/s/efd4a3b66b47)
 - [月光下的异世界之旅](https://pan.quark.cn/s/6d0a7bad14cb)
@@ -323,4 +324,5 @@
 - [处刑少女的生存之道](https://pan.quark.cn/s/dcc2770a3416)
 - [【完结】关于阴角死宅社畜的我，转生为森林之泉这档事～新工作是泉之女神～](https://pan.quark.cn/s/544082b99a96)
 - [国王游戏](https://pan.quark.cn/s/fed2b7d1ea03)
+- [山茶文具店](https://pan.quark.cn/s/36523c851e0b)
 
